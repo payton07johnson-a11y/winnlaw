@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winn Law Firm | Estate Planning & Probate Attorney | Upshur County, TX</title>
+  <meta name="description" content="Brandon T. Winn - Estate planning, probate, wills, and Lady Bird deeds attorney serving Upshur County and East Texas. Looking for a lawyer? You wanna Winn!">
+  <link rel="icon" type="image/png" href="images/favicon.png.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #1a2744;
+      --navy-dark: #0f1829;
+      --navy-light: #2a3a5c;
+      --gold: #c9a227;
+      --gold-light: #e3bc4a;
+      --gold-dark: #a68518;
+      --cream: #faf8f5;
+      --cream-dark: #f0ebe3;
+      --text-dark: #1a1a1a;
+      --text-gray: #555;
+      --text-light: #888;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: var(--cream);
+      color: var(--text-dark);
+      line-height: 1.7;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    /* Navigation */
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: rgba(26, 39, 68, 0.98);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(201, 162, 39, 0.3);
+    }
+
+    .nav-container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 85px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      text-decoration: none;
+    }
+
+    .logo-mustache-img {
+      width: 65px;
+      height: auto;
+    }
+
+    .footer-mustache-img {
+      width: 45px;
+      height: auto;
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--cream);
+      letter-spacing: 1px;
+    }
+
+    .logo-tagline {
+      font-size: 0.7rem;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+      list-style: none;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: var(--cream);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .nav-cta {
+      background: var(--gold);
+      color: var(--navy-dark) !important;
+      padding: 12px 28px;
+      border-radius: 3px;
+      font-weight: 600 !important;
+      transition: all 0.3s !important;
+    }
+
+    .nav-cta:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    .mobile-menu {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 10px;
+    }
+
+    .mobile-menu span {
+      width: 28px;
+      height: 2px;
+      background: var(--cream);
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      background: var(--navy);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-bg-pattern {
+      position: absolute;
+      inset: 0;
+      opacity: 0.05;
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c9a227' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .hero-container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      position: relative;
+      z-index: 10;
+    }
+
+    .hero-content {
+      padding: 2rem 0;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(201, 162, 39, 0.15);
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      padding: 8px 18px;
+      border-radius: 30px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      color: var(--cream);
+      margin-bottom: 1.5rem;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero-subtitle {
+      font-size: 1.15rem;
+      color: rgba(250, 248, 245, 0.8);
+      margin-bottom: 2rem;
+      max-width: 500px;
+    }
+
+    .hero-slogan {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      font-style: italic;
+      color: var(--gold);
+      margin-bottom: 2.5rem;
+      padding-left: 1rem;
+      border-left: 3px solid var(--gold);
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 36px;
+      border-radius: 3px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      text-decoration: none;
+      transition: all 0.3s;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: var(--navy-dark);
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-light);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(201, 162, 39, 0.3);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      border: 2px solid var(--cream);
+      color: var(--cream);
+    }
+
+    .btn-secondary:hover {
+      background: var(--cream);
+      color: var(--navy);
+    }
+
+    .hero-image {
+      position: relative;
+    }
+
+    .hero-image img {
+      width: 100%;
+      max-width: 550px;
+      border-radius: 8px;
+      box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+      border: 4px solid var(--gold);
+    }
+
+    .image-placeholder {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      background: linear-gradient(135deg, var(--navy-light) 0%, var(--navy) 100%);
+      border: 3px dashed var(--gold);
+      border-radius: 8px;
+      text-align: center;
+      color: var(--cream);
+    }
+
+    .image-placeholder span {
+      font-size: 4rem;
+    }
+
+    .image-placeholder p {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--gold);
+    }
+
+    .image-placeholder small {
+      font-size: 0.8rem;
+      color: rgba(250, 248, 245, 0.6);
+    }
+
+    .hero-placeholder {
+      width: 100%;
+      max-width: 550px;
+      aspect-ratio: 3/4;
+      padding: 2rem;
+    }
+
+    .about-placeholder {
+      width: 100%;
+      aspect-ratio: 4/3;
+      padding: 2rem;
+    }
+
+    .hero-image-badge {
+      position: absolute;
+      bottom: -20px;
+      left: -20px;
+      background: var(--gold);
+      color: var(--navy-dark);
+      padding: 1.2rem 1.5rem;
+      border-radius: 5px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .hero-image-badge-number {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .hero-image-badge-text {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* Section Styles */
+    section {
+      padding: 6rem 2rem;
+    }
+
+    .section-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 4rem;
+    }
+
+    .section-tag {
+      display: inline-block;
+      color: var(--gold-dark);
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      margin-bottom: 1rem;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      color: var(--navy);
+      margin-bottom: 1rem;
+    }
+
+    .section-subtitle {
+      color: var(--text-gray);
+      max-width: 600px;
+      margin: 0 auto;
+      font-size: 1.05rem;
+    }
+
+    /* Practice Areas */
+    .practice-areas {
+      background: var(--cream);
+    }
+
+    .practice-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+
+    .practice-grid .practice-card:nth-child(4),
+    .practice-grid .practice-card:nth-child(5) {
+      grid-column: span 1;
+    }
+
+    .practice-bottom-row {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .practice-bottom-row .practice-card {
+      flex: 0 1 calc(33.333% - 1rem);
+      max-width: 380px;
+    }
+
+    @media (max-width: 900px) {
+      .practice-grid {
+        grid-template-columns: 1fr;
+      }
+      .practice-bottom-row {
+        flex-direction: column;
+        align-items: center;
+      }
+      .practice-bottom-row .practice-card {
+        flex: 1;
+        max-width: 100%;
+        width: 100%;
+      }
+    }
+
+    .practice-card {
+      background: white;
+      border-radius: 8px;
+      padding: 2.5rem;
+      text-align: center;
+      transition: all 0.3s;
+      border: 1px solid var(--cream-dark);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .practice-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transition: transform 0.3s;
+    }
+
+    .practice-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(26, 39, 68, 0.1);
+    }
+
+    .practice-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .practice-link {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+
+    .learn-more {
+      display: inline-block;
+      margin-top: 1rem;
+      color: var(--gold-dark);
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: color 0.3s;
+    }
+
+    .practice-link:hover .learn-more {
+      color: var(--gold);
+    }
+
+    .practice-icon {
+      width: 80px;
+      height: 80px;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      margin: 0 auto 1.5rem;
+    }
+
+    .practice-card h3 {
+      font-size: 1.4rem;
+      color: var(--navy);
+      margin-bottom: 1rem;
+    }
+
+    .practice-card p {
+      color: var(--text-gray);
+      font-size: 0.95rem;
+    }
+
+    /* About Section */
+    .about {
+      background: var(--navy);
+      color: var(--cream);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .about-image img {
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    }
+
+    .about-content .section-tag {
+      color: var(--gold);
+    }
+
+    .about-content h2 {
+      font-size: 2.5rem;
+      color: var(--cream);
+      margin-bottom: 1.5rem;
+    }
+
+    .about-content h2 span {
+      color: var(--gold);
+    }
+
+    .about-content p {
+      color: rgba(250, 248, 245, 0.85);
+      margin-bottom: 1.5rem;
+      font-size: 1.05rem;
+    }
+
+    .about-features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .about-feature {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .about-feature-icon {
+      color: var(--gold);
+      font-size: 1.2rem;
+    }
+
+    /* Why Choose Section */
+    .why-choose {
+      background: var(--cream-dark);
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+
+    .why-card {
+      text-align: center;
+      padding: 2rem;
+    }
+
+    .why-number {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 4rem;
+      font-weight: 700;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: 1rem;
+    }
+
+    .why-card h3 {
+      font-size: 1.3rem;
+      color: var(--navy);
+      margin-bottom: 0.75rem;
+    }
+
+    .why-card p {
+      color: var(--text-gray);
+      font-size: 0.95rem;
+    }
+
+    /* CTA Section */
+    .cta {
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+      text-align: center;
+      padding: 5rem 2rem;
+    }
+
+    .cta h2 {
+      font-size: 2.5rem;
+      color: var(--navy-dark);
+      margin-bottom: 1rem;
+    }
+
+    .cta p {
+      color: rgba(26, 39, 68, 0.8);
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+    }
+
+    .cta .btn {
+      background: var(--navy);
+      color: var(--cream);
+    }
+
+    .cta .btn:hover {
+      background: var(--navy-dark);
+    }
+
+    /* Contact Section */
+    .contact {
+      background: var(--cream);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 4rem;
+    }
+
+    .contact-info h3 {
+      font-size: 1.8rem;
+      color: var(--navy);
+      margin-bottom: 1.5rem;
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      padding: 1.25rem;
+      background: white;
+      border-radius: 8px;
+      border: 1px solid var(--cream-dark);
+      transition: all 0.3s;
+    }
+
+    .contact-item:hover {
+      border-color: var(--gold);
+      box-shadow: 0 5px 20px rgba(201, 162, 39, 0.1);
+    }
+
+    .contact-item-icon {
+      width: 50px;
+      height: 50px;
+      background: var(--navy);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+
+    .contact-item-content h4 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.8rem;
+      color: var(--text-light);
+      margin-bottom: 0.25rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 600;
+    }
+
+    .contact-item-content p {
+      color: var(--navy);
+      font-size: 1rem;
+      font-weight: 500;
+    }
+
+    .contact-item-content a {
+      color: var(--navy);
+      text-decoration: none;
+    }
+
+    .contact-item-content a:hover {
+      color: var(--gold-dark);
+    }
+
+    .contact-form {
+      background: white;
+      padding: 2.5rem;
+      border-radius: 8px;
+      border: 1px solid var(--cream-dark);
+      box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+    }
+
+    .contact-form h3 {
+      font-size: 1.8rem;
+      color: var(--navy);
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-form > p {
+      color: var(--text-gray);
+      margin-bottom: 1.5rem;
+      font-size: 0.95rem;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.25rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--text-dark);
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 14px 16px;
+      background: var(--cream);
+      border: 1px solid var(--cream-dark);
+      border-radius: 5px;
+      color: var(--text-dark);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1rem;
+      transition: border-color 0.3s;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      outline: none;
+      border-color: var(--gold);
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .form-submit {
+      width: 100%;
+      margin-top: 0.5rem;
+    }
+
+    .form-disclaimer {
+      font-size: 0.8rem;
+      color: var(--text-light);
+      margin-top: 1rem;
+      text-align: center;
+    }
+
+    /* Service Area */
+    .service-area {
+      margin-top: 2rem;
+      padding: 1.5rem;
+      background: var(--cream);
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .service-area h4 {
+      font-size: 1rem;
+      color: var(--navy);
+      margin-bottom: 0.5rem;
+    }
+
+    .service-area p {
+      color: var(--text-gray);
+      font-size: 0.9rem;
+    }
+
+    .map-container {
+      margin-top: 1.5rem;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--cream-dark);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--navy-dark);
+      color: var(--cream);
+      padding: 3rem 2rem;
+    }
+
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-logo-mustache {
+      font-size: 1.5rem;
+    }
+
+    .footer-text {
+      color: rgba(250, 248, 245, 0.6);
+      font-size: 0.85rem;
+    }
+
+    .footer-disclaimer {
+      max-width: 1200px;
+      margin: 2rem auto 0;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(250, 248, 245, 0.1);
+      font-size: 0.75rem;
+      color: rgba(250, 248, 245, 0.4);
+      text-align: center;
+      line-height: 1.6;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .hero-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero-content {
+        order: 2;
+      }
+
+      .hero-image {
+        order: 1;
+      }
+
+      .hero-image img {
+        max-width: 400px;
+        margin: 0 auto;
+        display: block;
+      }
+
+      .hero-subtitle, .hero-slogan {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-slogan {
+        border-left: none;
+        border-bottom: 2px solid var(--gold);
+        padding-left: 0;
+        padding-bottom: 0.5rem;
+      }
+
+      .hero-buttons {
+        justify-content: center;
+      }
+
+      .hero-image-badge {
+        left: 50%;
+        transform: translateX(-50%);
+      }
+
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .why-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .mobile-menu {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .hero-buttons {
+        flex-direction: column;
+      }
+
+      .btn {
+        width: 100%;
+        justify-content: center;
+      }
+
+      section {
+        padding: 4rem 1rem;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      .about-features {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <img src="images/favicon.png.png" alt="Winn Law" class="logo-mustache-img">
+        <div class="logo-text">
+          <span class="logo-name">Winn Law Firm</span>
+          <span class="logo-tagline">Attorney at Law</span>
+        </div>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="#practice-areas">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="tel:9036809466" class="nav-cta">Call Now</a></li>
+      </ul>
+
+      <div class="mobile-menu" onclick="toggleMobileMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">⚖️ Upshur County & East Texas</div>
+        <h1>Protecting Your <span>Legacy</span> & Your <span>Family</span></h1>
+        <p class="hero-subtitle">
+          Experienced estate planning and probate attorney helping East Texas families 
+          secure their future through wills, trusts, and Lady Bird deeds.
+        </p>
+        <p class="hero-slogan">"Looking for a lawyer? You wanna Winn!"</p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">
+            <span>📋</span> Free Consultation
+          </a>
+          <a href="tel:9036809466" class="btn btn-secondary">
+            <span>📞</span> (903) 680-WINN
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="images/brandon-winn.jpg.jpg" alt="Brandon T. Winn, Estate Planning Attorney">
+        <div class="hero-image-badge">
+          <div class="hero-image-badge-number">20+</div>
+          <div class="hero-image-badge-text">Years Experience</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Practice Areas -->
+  <section class="practice-areas" id="practice-areas">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-tag">Practice Areas</div>
+        <h2 class="section-title">How We Can Help You</h2>
+        <p class="section-subtitle">
+          Comprehensive estate planning services to protect what matters most
+        </p>
+      </div>
+
+      <div class="practice-grid">
+        <a href="wills.html" class="practice-card practice-link">
+          <div class="practice-icon">📜</div>
+          <h3>Wills</h3>
+          <p>Ensure your wishes are carried out and your loved ones are provided for with a properly drafted will tailored to your unique situation.</p>
+          <span class="learn-more">Learn More →</span>
+        </a>
+
+        <a href="probate.html" class="practice-card practice-link">
+          <div class="practice-icon">🏛️</div>
+          <h3>Probate</h3>
+          <p>Navigate the probate process with confidence. We guide families through estate administration with compassion and efficiency.</p>
+          <span class="learn-more">Learn More →</span>
+        </a>
+
+        <a href="estate-planning.html" class="practice-card practice-link">
+          <div class="practice-icon">🏠</div>
+          <h3>Estate Planning & Lady Bird Deeds</h3>
+          <p>Comprehensive planning to protect your assets and transfer your home to heirs while retaining control. Avoid probate and protect Medicaid eligibility.</p>
+          <span class="learn-more">Learn More →</span>
+        </a>
+      </div>
+
+      <div class="practice-bottom-row">
+        <a href="criminal-defense.html" class="practice-card practice-link">
+          <div class="practice-icon">⚖️</div>
+          <h3>Criminal Defense</h3>
+          <p>Aggressive representation when you need it most. Protecting your rights and fighting for the best possible outcome in your case.</p>
+          <span class="learn-more">Learn More →</span>
+        </a>
+
+        <a href="mediation.html" class="practice-card practice-link">
+          <div class="practice-icon">🤝</div>
+          <h3>Mediation</h3>
+          <p>Resolve disputes efficiently without the cost and stress of litigation. Neutral, professional mediation services for all parties.</p>
+          <span class="learn-more">Learn More →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="section-container">
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="images/brandon-winn-2.jpg.jpg" alt="Brandon T. Winn in court">
+        </div>
+
+        <div class="about-content">
+          <div class="section-tag">About Attorney Winn</div>
+          <h2>Brandon T. <span>Winn</span></h2>
+          <p>
+            With over two decades of legal experience, Brandon T. Winn has dedicated his career 
+            to helping East Texas families protect their legacies. His straightforward approach 
+            and genuine care for clients has made Winn Law Firm a trusted name in Upshur County.
+          </p>
+          <p>
+            Brandon understands that estate planning isn't just about documents—it's about 
+            peace of mind. He takes the time to understand each client's unique situation and 
+            crafts personalized solutions that truly protect what matters most.
+          </p>
+
+          <div class="about-features">
+            <div class="about-feature">
+              <span class="about-feature-icon">✓</span>
+              <span>Personalized Attention</span>
+            </div>
+            <div class="about-feature">
+              <span class="about-feature-icon">✓</span>
+              <span>Clear Communication</span>
+            </div>
+            <div class="about-feature">
+              <span class="about-feature-icon">✓</span>
+              <span>Local & Accessible</span>
+            </div>
+            <div class="about-feature">
+              <span class="about-feature-icon">✓</span>
+              <span>Affordable Rates</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose -->
+  <section class="why-choose">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-tag">Why Choose Us</div>
+        <h2 class="section-title">The Winn Law Difference</h2>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-number">01</div>
+          <h3>Experience That Counts</h3>
+          <p>Decades of estate planning experience means we've seen it all and know how to handle complex situations.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-number">02</div>
+          <h3>Personal Service</h3>
+          <p>You work directly with Brandon—not passed off to paralegals. Your case gets the attention it deserves.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-number">03</div>
+          <h3>Community Focused</h3>
+          <p>Proudly serving Upshur County and surrounding communities. We're your neighbors, and we care.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="section-container">
+      <h2>Ready to Protect Your Legacy?</h2>
+      <p>Schedule a consultation today and take the first step toward peace of mind.</p>
+      <a href="tel:9036809466" class="btn">
+        <span>📞</span> Call (903) 680-WINN
+      </a>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-tag">Get In Touch</div>
+        <h2 class="section-title">Contact Winn Law Firm</h2>
+        <p class="section-subtitle">
+          Ready to discuss your estate planning needs? We're here to help.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Contact Information</h3>
+          
+          <div class="contact-item">
+            <div class="contact-item-icon">📞</div>
+            <div class="contact-item-content">
+              <h4>Primary Phone</h4>
+              <p><a href="tel:9036809466">(903) 680-WINN (9466)</a></p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">📱</div>
+            <div class="contact-item-content">
+              <h4>Secondary Phone</h4>
+              <p><a href="tel:9038433061">(903) 843-3061</a></p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div class="contact-item-content">
+              <h4>Office Address</h4>
+              <p>105 Simpson St<br>Gilmer, TX 75644</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">🕐</div>
+            <div class="contact-item-content">
+              <h4>Office Hours</h4>
+              <p>Mon - Fri: 9:00 AM - 5:00 PM</p>
+            </div>
+          </div>
+
+          <div class="service-area">
+            <h4>📍 Service Area</h4>
+            <p>Proudly serving Upshur County and adjacent counties including Gregg, Harrison, Marion, Camp, Wood, and Smith counties.</p>
+          </div>
+
+          <div class="map-container">
+            <iframe 
+              src="https://maps.google.com/maps?q=105+Simpson+St,+Gilmer,+TX+75644&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              width="100%" 
+              height="250" 
+              style="border:0; border-radius: 8px;" 
+              allowfullscreen="" 
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <h3>Request a Consultation</h3>
+          <p>Fill out the form below and we'll get back to you promptly.</p>
+          
+          <form id="contact-form" onsubmit="handleSubmit(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name *</label>
+                <input type="text" id="name" name="name" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email">
+            </div>
+
+            <div class="form-group">
+              <label for="service">What Do You Need Help With?</label>
+              <select id="service" name="service">
+                <option value="">Select a service...</option>
+                <option value="will">Will Preparation</option>
+                <option value="probate">Probate</option>
+                <option value="estate-planning">Estate Planning / Lady Bird Deed</option>
+                <option value="criminal">Criminal Defense</option>
+                <option value="mediation">Mediation</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Tell Us About Your Situation</label>
+              <textarea id="message" name="message" placeholder="Briefly describe what you need help with..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit">
+              <span>📧</span> Send Message
+            </button>
+
+            <p class="form-disclaimer">
+              Submitting this form does not create an attorney-client relationship.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <img src="images/favicon.png.png" alt="Winn Law" class="footer-mustache-img">
+        <span class="footer-text">© 2024 Winn Law Firm. All rights reserved.</span>
+      </div>
+    </div>
+    <p class="footer-disclaimer">
+      The information on this website is for general information purposes only. Nothing on this site should be taken as legal advice for any individual case or situation. This information is not intended to create, and receipt or viewing does not constitute, an attorney-client relationship.
+    </p>
+  </footer>
+
+  <script>
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    // Form handler
+    function handleSubmit(e) {
+      e.preventDefault();
+      alert('Thank you for contacting Winn Law Firm! We will reach out to you shortly.');
+      e.target.reset();
+    }
+
+    // Mobile menu
+    function toggleMobileMenu() {
+      const navLinks = document.querySelector('.nav-links');
+      navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+    }
+
+    // Navbar scroll effect
+    window.addEventListener('scroll', () => {
+      const nav = document.querySelector('.nav');
+      if (window.scrollY > 50) {
+        nav.style.background = 'rgba(26, 39, 68, 1)';
+      } else {
+        nav.style.background = 'rgba(26, 39, 68, 0.98)';
+      }
+    });
+  </script>
+</body>
+</html>
+

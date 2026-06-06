@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TTMBXV81RG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-TTMBXV81RG');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estate Planning & Lady Bird Deeds | Winn Law Firm | Upshur County, TX</title>
+  <meta name="description" content="Estate planning and Lady Bird deed services in Upshur County, Texas. Protect your assets and transfer property while avoiding probate. Call Brandon T. Winn.">
+  <link rel="icon" type="image/png" href="images/favicon.png.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #1a2744;
+      --navy-dark: #0f1829;
+      --navy-light: #2a3a5c;
+      --gold: #c9a227;
+      --gold-light: #e3bc4a;
+      --gold-dark: #a68518;
+      --cream: #faf8f5;
+      --cream-dark: #f0ebe3;
+      --text-dark: #1a1a1a;
+      --text-gray: #555;
+      --text-light: #888;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: var(--cream);
+      color: var(--text-dark);
+      line-height: 1.7;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: rgba(26, 39, 68, 0.98);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(201, 162, 39, 0.3);
+    }
+    .nav-container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 85px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      text-decoration: none;
+    }
+    .logo-mustache-img {
+      width: 65px;
+      height: auto;
+      filter: invert(1) sepia(1) saturate(5) hue-rotate(5deg) brightness(1.1);
+      mix-blend-mode: lighten;
+    }
+    .logo-text { display: flex; flex-direction: column; }
+    .logo-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--cream);
+      letter-spacing: 1px;
+    }
+    .logo-tagline {
+      font-size: 0.7rem;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+      list-style: none;
+      align-items: center;
+    }
+    .nav-links a {
+      color: var(--cream);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: color 0.3s;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta {
+      background: var(--gold);
+      color: var(--navy-dark) !important;
+      padding: 12px 28px;
+      border-radius: 3px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--gold-light); }
+
+    .page-hero {
+      padding: 160px 2rem 80px;
+      background: var(--navy);
+      position: relative;
+    }
+    .page-hero-bg {
+      position: absolute;
+      inset: 0;
+      opacity: 0.05;
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c9a227' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .page-hero-content {
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+      position: relative;
+      z-index: 10;
+    }
+    .breadcrumb { margin-bottom: 1rem; }
+    .breadcrumb a {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .breadcrumb span { color: rgba(250,248,245,0.5); font-size: 0.9rem; }
+    .page-hero h1 {
+      font-size: clamp(2.5rem, 5vw, 3.5rem);
+      color: var(--cream);
+      margin-bottom: 1rem;
+    }
+    .page-hero h1 span { color: var(--gold); }
+    .page-hero-subtitle {
+      font-size: 1.15rem;
+      color: rgba(250,248,245,0.8);
+      max-width: 650px;
+      margin: 0 auto;
+    }
+
+    section { padding: 5rem 2rem; }
+    .section-container { max-width: 1000px; margin: 0 auto; }
+
+    .intro { background: var(--cream); }
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .intro-content h2 {
+      font-size: 2.2rem;
+      color: var(--navy);
+      margin-bottom: 1.5rem;
+    }
+    .intro-content h2 span { color: var(--gold-dark); }
+    .intro-content p {
+      color: var(--text-gray);
+      margin-bottom: 1rem;
+      font-size: 1.05rem;
+    }
+    .intro-image {
+      background: var(--navy);
+      border-radius: 8px;
+      padding: 3rem;
+      text-align: center;
+    }
+    .intro-image-icon { font-size: 6rem; margin-bottom: 1rem; }
+    .intro-image p {
+      color: var(--gold);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.3rem;
+      font-style: italic;
+    }
+
+    .ladybird { background: var(--cream-dark); }
+    .ladybird h2 {
+      font-size: 2.2rem;
+      text-align: center;
+      color: var(--navy);
+      margin-bottom: 1rem;
+    }
+    .ladybird h2 span { color: var(--gold-dark); }
+    .ladybird-subtitle {
+      text-align: center;
+      color: var(--text-gray);
+      margin-bottom: 3rem;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .ladybird-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+    }
+    .ladybird-card {
+      background: white;
+      border: 1px solid var(--cream-dark);
+      border-radius: 8px;
+      padding: 2rem;
+      transition: all 0.3s;
+    }
+    .ladybird-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+    .ladybird-card h3 {
+      font-size: 1.3rem;
+      color: var(--navy);
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .ladybird-card p {
+      color: var(--text-gray);
+      font-size: 0.95rem;
+    }
+
+    .services { background: var(--navy); color: var(--cream); }
+    .services h2 {
+      font-size: 2.2rem;
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    .services h2 span { color: var(--gold); }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+    }
+    .service-item {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(201,162,39,0.2);
+      border-radius: 8px;
+      padding: 2rem;
+      transition: all 0.3s;
+    }
+    .service-item:hover {
+      border-color: var(--gold);
+      transform: translateY(-3px);
+    }
+    .service-item h3 {
+      font-size: 1.3rem;
+      color: var(--gold);
+      margin-bottom: 0.75rem;
+    }
+    .service-item p {
+      color: rgba(250,248,245,0.8);
+      font-size: 0.95rem;
+    }
+
+    .comparison { background: var(--cream); }
+    .comparison h2 {
+      font-size: 2.2rem;
+      text-align: center;
+      color: var(--navy);
+      margin-bottom: 3rem;
+    }
+    .comparison h2 span { color: var(--gold-dark); }
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    }
+    .comparison-table th,
+    .comparison-table td {
+      padding: 1.25rem 1.5rem;
+      text-align: left;
+      border-bottom: 1px solid var(--cream-dark);
+    }
+    .comparison-table th {
+      background: var(--navy);
+      color: var(--cream);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+    .comparison-table th:first-child { width: 40%; }
+    .comparison-table tr:last-child td { border-bottom: none; }
+    .comparison-table td:nth-child(2),
+    .comparison-table td:nth-child(3) { text-align: center; }
+    .check { color: #22c55e; font-size: 1.3rem; }
+    .cross { color: #ef4444; font-size: 1.3rem; }
+
+    .faq { background: var(--cream-dark); }
+    .faq h2 {
+      font-size: 2.2rem;
+      text-align: center;
+      color: var(--navy);
+      margin-bottom: 3rem;
+    }
+    .faq-list { max-width: 800px; margin: 0 auto; }
+    .faq-item {
+      background: white;
+      border: 1px solid var(--cream-dark);
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      overflow: hidden;
+    }
+    .faq-question {
+      padding: 1.5rem;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--navy);
+      transition: background 0.3s;
+    }
+    .faq-question:hover { background: var(--cream); }
+    .faq-icon {
+      color: var(--gold);
+      font-size: 1.5rem;
+      transition: transform 0.3s;
+    }
+    .faq-item.active .faq-icon { transform: rotate(45deg); }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-out;
+    }
+    .faq-answer-content {
+      padding: 0 1.5rem 1.5rem;
+      color: var(--text-gray);
+      line-height: 1.7;
+    }
+    .faq-item.active .faq-answer { max-height: 500px; }
+
+    .cta {
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+      text-align: center;
+      padding: 4rem 2rem;
+    }
+    .cta h2 {
+      font-size: 2.2rem;
+      color: var(--navy-dark);
+      margin-bottom: 1rem;
+    }
+    .cta p {
+      color: rgba(26,39,68,0.8);
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 36px;
+      border-radius: 3px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      text-decoration: none;
+      transition: all 0.3s;
+      background: var(--navy);
+      color: var(--cream);
+    }
+    .btn:hover {
+      background: var(--navy-dark);
+      transform: translateY(-2px);
+    }
+
+    .footer {
+      background: var(--navy-dark);
+      color: var(--cream);
+      padding: 3rem 2rem;
+    }
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .footer-mustache-img {
+      width: 45px;
+      height: auto;
+      filter: invert(1) sepia(1) saturate(5) hue-rotate(5deg) brightness(1.1);
+      mix-blend-mode: lighten;
+    }
+    .footer-text {
+      color: rgba(250,248,245,0.6);
+      font-size: 0.85rem;
+    }
+    .footer-disclaimer {
+      max-width: 1200px;
+      margin: 2rem auto 0;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(250,248,245,0.1);
+      font-size: 0.75rem;
+      color: rgba(250,248,245,0.4);
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      .intro-grid { grid-template-columns: 1fr; }
+      .ladybird-grid { grid-template-columns: 1fr; }
+      .services-grid { grid-template-columns: 1fr; }
+      .comparison-table { font-size: 0.85rem; }
+      .comparison-table th, .comparison-table td { padding: 1rem; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="images/favicon.png.png" alt="Winn Law" class="logo-mustache-img">
+        <div class="logo-text">
+          <span class="logo-name">Winn Law Firm</span>
+          <span class="logo-tagline">Attorney at Law</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#practice-areas">Services</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="tel:9036809466" class="nav-cta">Call Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span> / Estate Planning & Lady Bird Deeds</span>
+      </div>
+      <h1>Estate Planning & <span>Lady Bird Deeds</span></h1>
+      <p class="page-hero-subtitle">
+        Protect your assets, provide for your loved ones, and transfer property seamlessly—while avoiding the costs and delays of probate.
+      </p>
+    </div>
+  </section>
+
+  <section class="intro">
+    <div class="section-container">
+      <div class="intro-grid">
+        <div class="intro-content">
+          <h2>Plan Today, <span>Protect</span> Tomorrow</h2>
+          <p>
+            Estate planning is about more than just what happens after you're gone—it's about 
+            protecting your family, preserving your assets, and ensuring your wishes are honored. 
+            A comprehensive estate plan gives you control over your future and peace of mind today.
+          </p>
+          <p>
+            Whether you're just starting to think about estate planning or need to update an existing 
+            plan, Brandon T. Winn provides personalized guidance tailored to your family's unique needs 
+            and goals.
+          </p>
+          <p>
+            From simple wills to complex trusts to the increasingly popular Lady Bird deed, we'll help 
+            you understand your options and create a plan that works for you.
+          </p>
+        </div>
+        <div class="intro-image">
+          <div class="intro-image-icon">🏠</div>
+          <p>"The best time to plan your estate was yesterday. The second best time is today."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ladybird">
+    <div class="section-container">
+      <h2>What is a <span>Lady Bird Deed?</span></h2>
+      <p class="ladybird-subtitle">
+        A Lady Bird deed (also called an enhanced life estate deed) is a powerful estate planning tool 
+        that lets you transfer your home to your heirs while keeping full control during your lifetime.
+      </p>
+      <div class="ladybird-grid">
+        <div class="ladybird-card">
+          <h3>✅ Keep Full Control</h3>
+          <p>You retain complete ownership and control of your property. You can sell it, mortgage it, or change your mind at any time—no permission needed from the beneficiaries.</p>
+        </div>
+        <div class="ladybird-card">
+          <h3>✅ Avoid Probate</h3>
+          <p>When you pass away, the property automatically transfers to your named beneficiaries without going through probate. No court involvement, no delays, no extra costs.</p>
+        </div>
+        <div class="ladybird-card">
+          <h3>✅ Protect Medicaid Eligibility</h3>
+          <p>Unlike some other transfer methods, a Lady Bird deed doesn't disqualify you from Medicaid. The property isn't considered a gift, so there's no lookback period penalty.</p>
+        </div>
+        <div class="ladybird-card">
+          <h3>✅ Tax Benefits</h3>
+          <p>Your heirs receive a "stepped-up" tax basis, meaning they won't owe capital gains taxes on the property's appreciation during your lifetime if they sell it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services">
+    <div class="section-container">
+      <h2>Our Estate Planning <span>Services</span></h2>
+      <div class="services-grid">
+        <div class="service-item">
+          <h3>📜 Wills & Codicils</h3>
+          <p>Properly drafted wills that clearly express your wishes, name guardians for minor children, and designate who receives your property.</p>
+        </div>
+        <div class="service-item">
+          <h3>🏠 Lady Bird Deeds</h3>
+          <p>Transfer your home to heirs automatically upon death while retaining full control and protecting Medicaid eligibility.</p>
+        </div>
+        <div class="service-item">
+          <h3>⚕️ Medical Power of Attorney</h3>
+          <p>Designate someone you trust to make healthcare decisions for you if you become unable to make them yourself.</p>
+        </div>
+        <div class="service-item">
+          <h3>💼 Durable Power of Attorney</h3>
+          <p>Authorize a trusted person to handle your financial affairs if you're incapacitated, avoiding the need for guardianship proceedings.</p>
+        </div>
+        <div class="service-item">
+          <h3>📋 Directive to Physicians</h3>
+          <p>Also known as a living will, this document specifies your wishes regarding life-sustaining treatment.</p>
+        </div>
+        <div class="service-item">
+          <h3>🔄 Beneficiary Reviews</h3>
+          <p>We review your existing accounts and policies to ensure beneficiary designations align with your overall estate plan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="comparison">
+    <div class="section-container">
+      <h2>Lady Bird Deed vs. <span>Other Options</span></h2>
+      <table class="comparison-table">
+        <tr>
+          <th>Feature</th>
+          <th>Lady Bird Deed</th>
+          <th>Regular Deed Transfer</th>
+        </tr>
+        <tr>
+          <td>Keep control of property</td>
+          <td><span class="check">✓</span></td>
+          <td><span class="cross">✗</span></td>
+        </tr>
+        <tr>
+          <td>Avoid probate</td>
+          <td><span class="check">✓</span></td>
+          <td><span class="check">✓</span></td>
+        </tr>
+        <tr>
+          <td>Can sell/mortgage without permission</td>
+          <td><span class="check">✓</span></td>
+          <td><span class="cross">✗</span></td>
+        </tr>
+        <tr>
+          <td>No Medicaid penalty</td>
+          <td><span class="check">✓</span></td>
+          <td><span class="cross">✗</span></td>
+        </tr>
+        <tr>
+          <td>Stepped-up tax basis for heirs</td>
+          <td><span class="check">✓</span></td>
+          <td><span class="cross">✗</span></td>
+        </tr>
+        <tr>
+          <td>Can change beneficiaries anytime</td>
+          <td><span class="check">✓</span></td>
+          <td><span class="cross">✗</span></td>
+        </tr>
+      </table>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="section-container">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Who should consider a Lady Bird deed?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Lady Bird deeds are ideal for homeowners who want to pass their property to heirs without probate, especially those concerned about Medicaid planning. They're particularly popular among seniors who want to protect their home while maintaining independence and control.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>How much does estate planning cost?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Costs vary based on the complexity of your situation and the documents needed. We offer affordable flat-fee packages for basic estate planning (will, powers of attorney, directive to physicians). Lady Bird deeds are typically a separate flat fee. Contact us for a free consultation and quote.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Can I change or revoke a Lady Bird deed?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Yes! That's one of the biggest advantages. You can revoke the deed, change the beneficiaries, sell the property, or take out a mortgage—all without needing anyone's permission. You retain complete control until death.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>What's the difference between a will and estate planning?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              A will is just one component of estate planning. A comprehensive estate plan also includes powers of attorney (financial and medical), healthcare directives, beneficiary designations, and potentially tools like Lady Bird deeds or trusts. Together, these documents protect you during life and after death.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>When should I update my estate plan?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Review your estate plan every 3-5 years or after major life events: marriage, divorce, birth of children/grandchildren, death of a beneficiary, significant changes in assets, or moving to a new state. Laws change too, so periodic review ensures your plan remains effective.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="section-container">
+      <h2>Ready to Protect Your Legacy?</h2>
+      <p>Let's create an estate plan that gives you peace of mind. Schedule your free consultation today.</p>
+      <a href="tel:9036809466" class="btn">
+        📞 Call (903) 680-WINN
+      </a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <img src="images/favicon.png.png" alt="Winn Law" class="footer-mustache-img">
+        <span class="footer-text">© 2024 Winn Law Firm. All rights reserved.</span>
+      </div>
+    </div>
+    <p class="footer-disclaimer">
+      The information on this website is for general information purposes only. Nothing on this site should be taken as legal advice for any individual case or situation.
+    </p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.faq-question').forEach(question => {
+      question.addEventListener('click', () => {
+        const item = question.parentElement;
+        const isActive = item.classList.contains('active');
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+        if (!isActive) item.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
+

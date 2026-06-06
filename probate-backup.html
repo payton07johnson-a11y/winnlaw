@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Probate Services | Winn Law Firm | Upshur County, TX</title>
+  <meta name="description" content="Experienced probate attorney in Upshur County, Texas. We guide families through the probate process with compassion and efficiency. Call Brandon T. Winn today.">
+  <link rel="icon" type="image/png" href="images/favicon.png.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #1a2744;
+      --navy-dark: #0f1829;
+      --navy-light: #2a3a5c;
+      --gold: #c9a227;
+      --gold-light: #e3bc4a;
+      --gold-dark: #a68518;
+      --cream: #faf8f5;
+      --cream-dark: #f0ebe3;
+      --text-dark: #1a1a1a;
+      --text-gray: #555;
+      --text-light: #888;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: var(--cream);
+      color: var(--text-dark);
+      line-height: 1.7;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    /* Navigation */
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: rgba(26, 39, 68, 0.98);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(201, 162, 39, 0.3);
+    }
+    .nav-container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 85px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      text-decoration: none;
+    }
+    .logo-mustache-img {
+      width: 65px;
+      height: auto;
+      filter: invert(1) sepia(1) saturate(5) hue-rotate(5deg) brightness(1.1);
+      mix-blend-mode: lighten;
+    }
+    .logo-text { display: flex; flex-direction: column; }
+    .logo-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--cream);
+      letter-spacing: 1px;
+    }
+    .logo-tagline {
+      font-size: 0.7rem;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+      list-style: none;
+      align-items: center;
+    }
+    .nav-links a {
+      color: var(--cream);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: color 0.3s;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta {
+      background: var(--gold);
+      color: var(--navy-dark) !important;
+      padding: 12px 28px;
+      border-radius: 3px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--gold-light); }
+
+    /* Page Hero */
+    .page-hero {
+      padding: 160px 2rem 80px;
+      background: var(--navy);
+      position: relative;
+    }
+    .page-hero-bg {
+      position: absolute;
+      inset: 0;
+      opacity: 0.05;
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c9a227' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .page-hero-content {
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+      position: relative;
+      z-index: 10;
+    }
+    .breadcrumb {
+      margin-bottom: 1rem;
+    }
+    .breadcrumb a {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .breadcrumb span { color: rgba(250,248,245,0.5); font-size: 0.9rem; }
+    .page-hero h1 {
+      font-size: clamp(2.5rem, 5vw, 3.5rem);
+      color: var(--cream);
+      margin-bottom: 1rem;
+    }
+    .page-hero h1 span { color: var(--gold); }
+    .page-hero-subtitle {
+      font-size: 1.15rem;
+      color: rgba(250,248,245,0.8);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Content Sections */
+    section { padding: 5rem 2rem; }
+    .section-container { max-width: 1000px; margin: 0 auto; }
+
+    /* Intro Section */
+    .intro {
+      background: var(--cream);
+    }
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .intro-content h2 {
+      font-size: 2.2rem;
+      color: var(--navy);
+      margin-bottom: 1.5rem;
+    }
+    .intro-content h2 span { color: var(--gold-dark); }
+    .intro-content p {
+      color: var(--text-gray);
+      margin-bottom: 1rem;
+      font-size: 1.05rem;
+    }
+    .intro-image {
+      background: var(--navy);
+      border-radius: 8px;
+      padding: 3rem;
+      text-align: center;
+    }
+    .intro-image-icon {
+      font-size: 6rem;
+      margin-bottom: 1rem;
+    }
+    .intro-image p {
+      color: var(--gold);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.3rem;
+      font-style: italic;
+    }
+
+    /* Types Section */
+    .types {
+      background: var(--cream-dark);
+    }
+    .types h2 {
+      font-size: 2.2rem;
+      text-align: center;
+      color: var(--navy);
+      margin-bottom: 3rem;
+    }
+    .types h2 span { color: var(--gold-dark); }
+    .types-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+    }
+    .type-card {
+      background: white;
+      border: 1px solid var(--cream-dark);
+      border-radius: 8px;
+      padding: 2rem;
+      transition: all 0.3s;
+    }
+    .type-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+    .type-card h3 {
+      font-size: 1.3rem;
+      color: var(--navy);
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .type-card p {
+      color: var(--text-gray);
+      font-size: 0.95rem;
+    }
+
+    /* What's Included */
+    .included {
+      background: var(--navy);
+      color: var(--cream);
+    }
+    .included h2 {
+      font-size: 2.2rem;
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    .included h2 span { color: var(--gold); }
+    .included-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+    }
+    .included-item {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(201,162,39,0.2);
+      border-radius: 8px;
+      padding: 2rem;
+      transition: all 0.3s;
+    }
+    .included-item:hover {
+      border-color: var(--gold);
+      transform: translateY(-3px);
+    }
+    .included-item h3 {
+      font-size: 1.3rem;
+      color: var(--gold);
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .included-item p {
+      color: rgba(250,248,245,0.8);
+      font-size: 0.95rem;
+    }
+
+    /* Timeline Section */
+    .timeline {
+      background: var(--cream);
+    }
+    .timeline h2 {
+      font-size: 2.2rem;
+      text-align: center;
+      color: var(--navy);
+      margin-bottom: 1rem;
+    }
+    .timeline h2 span { color: var(--gold-dark); }
+    .timeline-subtitle {
+      text-align: center;
+      color: var(--text-gray);
+      margin-bottom: 3rem;
+    }
+    .timeline-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+    .timeline-step {
+      display: flex;
+      gap: 2rem;
+      align-items: flex-start;
+    }
+    .step-number {
+      width: 60px;
+      height: 60px;
+      background: var(--navy);
+      color: var(--gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .step-content h3 {
+      font-size: 1.4rem;
+      color: var(--navy);
+      margin-bottom: 0.5rem;
+    }
+    .step-content p {
+      color: var(--text-gray);
+    }
+    .step-time {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy-dark);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 20px;
+      margin-top: 0.5rem;
+    }
+
+    /* FAQ Section */
+    .faq {
+      background: var(--cream-dark);
+    }
+    .faq h2 {
+      font-size: 2.2rem;
+      text-align: center;
+      color: var(--navy);
+      margin-bottom: 3rem;
+    }
+    .faq-list {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .faq-item {
+      background: white;
+      border: 1px solid var(--cream-dark);
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      overflow: hidden;
+    }
+    .faq-question {
+      padding: 1.5rem;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--navy);
+      transition: background 0.3s;
+    }
+    .faq-question:hover {
+      background: var(--cream);
+    }
+    .faq-icon {
+      color: var(--gold);
+      font-size: 1.5rem;
+      transition: transform 0.3s;
+    }
+    .faq-item.active .faq-icon {
+      transform: rotate(45deg);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-out;
+    }
+    .faq-answer-content {
+      padding: 0 1.5rem 1.5rem;
+      color: var(--text-gray);
+      line-height: 1.7;
+    }
+    .faq-item.active .faq-answer {
+      max-height: 500px;
+    }
+
+    /* CTA Section */
+    .cta {
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+      text-align: center;
+      padding: 4rem 2rem;
+    }
+    .cta h2 {
+      font-size: 2.2rem;
+      color: var(--navy-dark);
+      margin-bottom: 1rem;
+    }
+    .cta p {
+      color: rgba(26,39,68,0.8);
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 36px;
+      border-radius: 3px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      text-decoration: none;
+      transition: all 0.3s;
+      background: var(--navy);
+      color: var(--cream);
+    }
+    .btn:hover {
+      background: var(--navy-dark);
+      transform: translateY(-2px);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--navy-dark);
+      color: var(--cream);
+      padding: 3rem 2rem;
+    }
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .footer-mustache-img {
+      width: 45px;
+      height: auto;
+      filter: invert(1) sepia(1) saturate(5) hue-rotate(5deg) brightness(1.1);
+      mix-blend-mode: lighten;
+    }
+    .footer-text {
+      color: rgba(250,248,245,0.6);
+      font-size: 0.85rem;
+    }
+    .footer-disclaimer {
+      max-width: 1200px;
+      margin: 2rem auto 0;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(250,248,245,0.1);
+      font-size: 0.75rem;
+      color: rgba(250,248,245,0.4);
+      text-align: center;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .intro-grid { grid-template-columns: 1fr; }
+      .types-grid { grid-template-columns: 1fr; }
+      .included-grid { grid-template-columns: 1fr; }
+      .timeline-step { flex-direction: column; text-align: center; }
+      .step-number { margin: 0 auto; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="images/favicon.png.png" alt="Winn Law" class="logo-mustache-img">
+        <div class="logo-text">
+          <span class="logo-name">Winn Law Firm</span>
+          <span class="logo-tagline">Attorney at Law</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#practice-areas">Services</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="tel:9036809466" class="nav-cta">Call Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span> / Probate</span>
+      </div>
+      <h1><span>Probate</span> Services</h1>
+      <p class="page-hero-subtitle">
+        Guiding East Texas families through the probate process with experience, compassion, and efficiency.
+      </p>
+    </div>
+  </section>
+
+  <!-- Intro Section -->
+  <section class="intro">
+    <div class="section-container">
+      <div class="intro-grid">
+        <div class="intro-content">
+          <h2>What is <span>Probate?</span></h2>
+          <p>
+            Probate is the legal process of administering a deceased person's estate. It involves 
+            validating the will (if one exists), identifying and valuing assets, paying debts and taxes, 
+            and distributing remaining assets to the rightful heirs.
+          </p>
+          <p>
+            While probate can seem overwhelming during an already difficult time, having an experienced 
+            attorney by your side makes all the difference. Brandon T. Winn has guided countless 
+            Upshur County families through probate, handling the legal complexities so you can focus 
+            on what matters most—your family.
+          </p>
+          <p>
+            Whether your loved one left a will or died intestate (without a will), we can help 
+            navigate the process efficiently and minimize stress during this challenging time.
+          </p>
+        </div>
+        <div class="intro-image">
+          <div class="intro-image-icon">🏛️</div>
+          <p>"We handle the legal burden so you can focus on healing."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Types of Probate -->
+  <section class="types">
+    <div class="section-container">
+      <h2>Types of <span>Probate</span> in Texas</h2>
+      <div class="types-grid">
+        <div class="type-card">
+          <h3>📋 Independent Administration</h3>
+          <p>The most common and efficient form of probate in Texas. The executor can manage the estate with minimal court oversight, saving time and money. Available when the will authorizes it or all heirs agree.</p>
+        </div>
+        <div class="type-card">
+          <h3>⚖️ Dependent Administration</h3>
+          <p>Requires court approval for most actions. Used when there's no will, disputes among heirs, or the will doesn't authorize independent administration. More time-consuming but provides additional oversight.</p>
+        </div>
+        <div class="type-card">
+          <h3>📝 Muniment of Title</h3>
+          <p>A simplified process when there are no debts (other than secured debts on real property). The will is filed with the court to transfer title to property without full administration.</p>
+        </div>
+        <div class="type-card">
+          <h3>👥 Small Estate Affidavit</h3>
+          <p>For estates valued under $75,000 (excluding homestead and exempt property) when there's no will. A simpler alternative that avoids formal probate entirely.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What's Included -->
+  <section class="included">
+    <div class="section-container">
+      <h2>Our <span>Probate</span> Services Include</h2>
+      <div class="included-grid">
+        <div class="included-item">
+          <h3>📄 Filing & Court Representation</h3>
+          <p>We prepare and file all necessary court documents, represent you at hearings, and ensure all legal requirements are met throughout the process.</p>
+        </div>
+        <div class="included-item">
+          <h3>🔍 Asset Identification</h3>
+          <p>We help locate and inventory all estate assets including real property, bank accounts, investments, vehicles, and personal property.</p>
+        </div>
+        <div class="included-item">
+          <h3>💳 Creditor Claims</h3>
+          <p>We handle notification to creditors, evaluate claims against the estate, and ensure only valid debts are paid from estate assets.</p>
+        </div>
+        <div class="included-item">
+          <h3>📊 Estate Accounting</h3>
+          <p>Proper accounting of all estate transactions, from income received to debts paid, ensuring transparency and compliance with legal requirements.</p>
+        </div>
+        <div class="included-item">
+          <h3>🏠 Property Transfers</h3>
+          <p>We handle the legal transfer of real estate, vehicles, and other titled property to the rightful heirs or beneficiaries.</p>
+        </div>
+        <div class="included-item">
+          <h3>👨‍👩‍👧‍👦 Heir Determination</h3>
+          <p>When there's no will, we help identify legal heirs under Texas intestacy laws and ensure proper distribution of assets.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline Section -->
+  <section class="timeline">
+    <div class="section-container">
+      <h2>The Probate <span>Timeline</span></h2>
+      <p class="timeline-subtitle">Every estate is different, but here's a general overview of the process</p>
+      <div class="timeline-steps">
+        <div class="timeline-step">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h3>File Application</h3>
+            <p>We file the probate application with the court, along with the original will (if one exists) and death certificate.</p>
+            <span class="step-time">Week 1-2</span>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h3>Waiting Period & Hearing</h3>
+            <p>Texas requires a waiting period before the hearing. We attend the hearing to have the will admitted and executor appointed.</p>
+            <span class="step-time">Week 2-4</span>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h3>Letters Testamentary Issued</h3>
+            <p>Once appointed, the executor receives Letters Testamentary—the legal authority to act on behalf of the estate.</p>
+            <span class="step-time">Week 4-5</span>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h3>Notice to Creditors</h3>
+            <p>We publish notice to creditors and notify known creditors directly. Creditors have a limited time to file claims.</p>
+            <span class="step-time">Month 2-6</span>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="step-number">5</div>
+          <div class="step-content">
+            <h3>Pay Debts & Distribute Assets</h3>
+            <p>After the creditor period expires, we pay valid debts and distribute remaining assets to beneficiaries according to the will or Texas law.</p>
+            <span class="step-time">Month 6-12</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq">
+    <div class="section-container">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>How long does probate take in Texas?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Most independent administrations take 6-12 months to complete. Simpler estates can be faster, while complex estates with disputes, multiple properties, or business interests may take longer. We work to move the process along as efficiently as possible.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>How much does probate cost?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Probate costs include attorney fees, court filing fees, publication costs, and sometimes appraisal fees. We provide transparent pricing upfront and often offer flat-fee arrangements for straightforward cases. The total cost depends on the complexity of the estate.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>What if there's no will?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              When someone dies without a will (intestate), Texas law determines who inherits. We can still guide you through the process—it's called an "administration" rather than probate of a will. An administrator is appointed instead of an executor, and assets are distributed according to the state's intestacy laws.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Can probate be avoided?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Yes, with proper planning. Assets held in trusts, accounts with beneficiary designations, jointly-owned property with right of survivorship, and Lady Bird deeds can all pass outside of probate. If you're concerned about probate for your own estate, we can help with planning to minimize or avoid it.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Do I need a lawyer for probate?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              While not legally required, probate involves complex legal procedures, strict deadlines, and potential liability for the executor. Mistakes can be costly and time-consuming to fix. Having an experienced probate attorney protects you from personal liability and ensures the estate is handled properly.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>How long do I have to file for probate?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              In Texas, a will should be filed for probate within 4 years of the person's death. After 4 years, the will can still be admitted as a "muniment of title" in some cases, but full probate is no longer available. Don't wait—contact us as soon as possible after a loved one passes.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta">
+    <div class="section-container">
+      <h2>Need Help With Probate?</h2>
+      <p>We're here to guide you through every step. Schedule a consultation to discuss your situation.</p>
+      <a href="tel:9036809466" class="btn">
+        📞 Call (903) 680-WINN
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <img src="images/favicon.png.png" alt="Winn Law" class="footer-mustache-img">
+        <span class="footer-text">© 2024 Winn Law Firm. All rights reserved.</span>
+      </div>
+    </div>
+    <p class="footer-disclaimer">
+      The information on this website is for general information purposes only. Nothing on this site should be taken as legal advice for any individual case or situation.
+    </p>
+  </footer>
+
+  <script>
+    // FAQ Accordion
+    document.querySelectorAll('.faq-question').forEach(question => {
+      question.addEventListener('click', () => {
+        const item = question.parentElement;
+        const isActive = item.classList.contains('active');
+        
+        // Close all other items
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+        
+        // Toggle current item
+        if (!isActive) {
+          item.classList.add('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
+

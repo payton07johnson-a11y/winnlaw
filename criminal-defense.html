@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TTMBXV81RG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-TTMBXV81RG');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Criminal Defense Attorney | Winn Law Firm | Upshur County, TX</title>
+  <meta name="description" content="Experienced criminal defense attorney in Upshur County, Texas. Protecting your rights and fighting for the best outcome. Call Brandon T. Winn today.">
+  <link rel="icon" type="image/png" href="images/favicon.png.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #1a2744;
+      --navy-dark: #0f1829;
+      --navy-light: #2a3a5c;
+      --gold: #c9a227;
+      --gold-light: #e3bc4a;
+      --gold-dark: #a68518;
+      --cream: #faf8f5;
+      --cream-dark: #f0ebe3;
+      --text-dark: #1a1a1a;
+      --text-gray: #555;
+      --text-light: #888;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: var(--cream);
+      color: var(--text-dark);
+      line-height: 1.7;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: rgba(26, 39, 68, 0.98);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(201, 162, 39, 0.3);
+    }
+    .nav-container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 85px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      text-decoration: none;
+    }
+    .logo-mustache-img {
+      width: 65px;
+      height: auto;
+      filter: invert(1) sepia(1) saturate(5) hue-rotate(5deg) brightness(1.1);
+      mix-blend-mode: lighten;
+    }
+    .logo-text { display: flex; flex-direction: column; }
+    .logo-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--cream);
+      letter-spacing: 1px;
+    }
+    .logo-tagline {
+      font-size: 0.7rem;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+      list-style: none;
+      align-items: center;
+    }
+    .nav-links a {
+      color: var(--cream);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: color 0.3s;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta {
+      background: var(--gold);
+      color: var(--navy-dark) !important;
+      padding: 12px 28px;
+      border-radius: 3px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--gold-light); }
+
+    .page-hero {
+      padding: 160px 2rem 80px;
+      background: var(--navy);
+      position: relative;
+    }
+    .page-hero-bg {
+      position: absolute;
+      inset: 0;
+      opacity: 0.05;
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c9a227' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .page-hero-content {
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+      position: relative;
+      z-index: 10;
+    }
+    .breadcrumb { margin-bottom: 1rem; }
+    .breadcrumb a {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .breadcrumb span { color: rgba(250,248,245,0.5); font-size: 0.9rem; }
+    .page-hero h1 {
+      font-size: clamp(2.5rem, 5vw, 3.5rem);
+      color: var(--cream);
+      margin-bottom: 1rem;
+    }
+    .page-hero h1 span { color: var(--gold); }
+    .page-hero-subtitle {
+      font-size: 1.15rem;
+      color: rgba(250,248,245,0.8);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .urgent-banner {
+      background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%);
+      color: white;
+      padding: 1.5rem 2rem;
+      text-align: center;
+    }
+    .urgent-banner p {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+    .urgent-banner a {
+      color: white;
+      font-weight: 700;
+      font-size: 1.3rem;
+    }
+
+    section { padding: 5rem 2rem; }
+    .section-container { max-width: 1000px; margin: 0 auto; }
+
+    .intro { background: var(--cream); }
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .intro-content h2 {
+      font-size: 2.2rem;
+      color: var(--navy);
+      margin-bottom: 1.5rem;
+    }
+    .intro-content h2 span { color: var(--gold-dark); }
+    .intro-content p {
+      color: var(--text-gray);
+      margin-bottom: 1rem;
+      font-size: 1.05rem;
+    }
+    .intro-image {
+      background: var(--navy);
+      border-radius: 8px;
+      padding: 3rem;
+      text-align: center;
+    }
+    .intro-image-icon { font-size: 6rem; margin-bottom: 1rem; }
+    .intro-image p {
+      color: var(--gold);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.3rem;
+      font-style: italic;
+    }
+
+    .cases { background: var(--cream-dark); }
+    .cases h2 {
+      font-size: 2.2rem;
+      text-align: center;
+      color: var(--navy);
+      margin-bottom: 3rem;
+    }
+    .cases h2 span { color: var(--gold-dark); }
+    .cases-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .case-card {
+      background: white;
+      border: 1px solid var(--cream-dark);
+      border-radius: 8px;
+      padding: 1.5rem;
+      text-align: center;
+      transition: all 0.3s;
+    }
+    .case-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+    .case-card-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+    .case-card h3 {
+      font-size: 1.1rem;
+      color: var(--navy);
+      margin-bottom: 0.5rem;
+    }
+    .case-card p {
+      color: var(--text-gray);
+      font-size: 0.85rem;
+    }
+
+    .approach { background: var(--navy); color: var(--cream); }
+    .approach h2 {
+      font-size: 2.2rem;
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    .approach h2 span { color: var(--gold); }
+    .approach-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+    }
+    .approach-item {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(201,162,39,0.2);
+      border-radius: 8px;
+      padding: 2rem;
+      transition: all 0.3s;
+    }
+    .approach-item:hover {
+      border-color: var(--gold);
+      transform: translateY(-3px);
+    }
+    .approach-item h3 {
+      font-size: 1.3rem;
+      color: var(--gold);
+      margin-bottom: 0.75rem;
+    }
+    .approach-item p {
+      color: rgba(250,248,245,0.8);
+      font-size: 0.95rem;
+    }
+
+    .rights { background: var(--cream); }
+    .rights h2 {
+      font-size: 2.2rem;
+      text-align: center;
+      color: var(--navy);
+      margin-bottom: 1rem;
+    }
+    .rights h2 span { color: var(--gold-dark); }
+    .rights-subtitle {
+      text-align: center;
+      color: var(--text-gray);
+      margin-bottom: 3rem;
+    }
+    .rights-list {
+      max-width: 700px;
+      margin: 0 auto;
+      display: grid;
+      gap: 1rem;
+    }
+    .rights-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      background: white;
+      padding: 1.25rem;
+      border-radius: 8px;
+      border: 1px solid var(--cream-dark);
+    }
+    .rights-icon {
+      width: 40px;
+      height: 40px;
+      background: var(--navy);
+      color: var(--gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+    .rights-item h3 {
+      font-size: 1.1rem;
+      color: var(--navy);
+      margin-bottom: 0.25rem;
+    }
+    .rights-item p {
+      color: var(--text-gray);
+      font-size: 0.9rem;
+    }
+
+    .faq { background: var(--cream-dark); }
+    .faq h2 {
+      font-size: 2.2rem;
+      text-align: center;
+      color: var(--navy);
+      margin-bottom: 3rem;
+    }
+    .faq-list { max-width: 800px; margin: 0 auto; }
+    .faq-item {
+      background: white;
+      border: 1px solid var(--cream-dark);
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      overflow: hidden;
+    }
+    .faq-question {
+      padding: 1.5rem;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--navy);
+      transition: background 0.3s;
+    }
+    .faq-question:hover { background: var(--cream); }
+    .faq-icon {
+      color: var(--gold);
+      font-size: 1.5rem;
+      transition: transform 0.3s;
+    }
+    .faq-item.active .faq-icon { transform: rotate(45deg); }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-out;
+    }
+    .faq-answer-content {
+      padding: 0 1.5rem 1.5rem;
+      color: var(--text-gray);
+      line-height: 1.7;
+    }
+    .faq-item.active .faq-answer { max-height: 500px; }
+
+    .cta {
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+      text-align: center;
+      padding: 4rem 2rem;
+    }
+    .cta h2 {
+      font-size: 2.2rem;
+      color: var(--navy-dark);
+      margin-bottom: 1rem;
+    }
+    .cta p {
+      color: rgba(26,39,68,0.8);
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 36px;
+      border-radius: 3px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      text-decoration: none;
+      transition: all 0.3s;
+      background: var(--navy);
+      color: var(--cream);
+    }
+    .btn:hover {
+      background: var(--navy-dark);
+      transform: translateY(-2px);
+    }
+
+    .footer {
+      background: var(--navy-dark);
+      color: var(--cream);
+      padding: 3rem 2rem;
+    }
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .footer-mustache-img {
+      width: 45px;
+      height: auto;
+      filter: invert(1) sepia(1) saturate(5) hue-rotate(5deg) brightness(1.1);
+      mix-blend-mode: lighten;
+    }
+    .footer-text {
+      color: rgba(250,248,245,0.6);
+      font-size: 0.85rem;
+    }
+    .footer-disclaimer {
+      max-width: 1200px;
+      margin: 2rem auto 0;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(250,248,245,0.1);
+      font-size: 0.75rem;
+      color: rgba(250,248,245,0.4);
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      .intro-grid { grid-template-columns: 1fr; }
+      .cases-grid { grid-template-columns: 1fr; }
+      .approach-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="images/favicon.png.png" alt="Winn Law" class="logo-mustache-img">
+        <div class="logo-text">
+          <span class="logo-name">Winn Law Firm</span>
+          <span class="logo-tagline">Attorney at Law</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#practice-areas">Services</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="tel:9036809466" class="nav-cta">Call Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span> / Criminal Defense</span>
+      </div>
+      <h1><span>Criminal Defense</span> Attorney</h1>
+      <p class="page-hero-subtitle">
+        Protecting your rights, your freedom, and your future. Aggressive representation when you need it most.
+      </p>
+    </div>
+  </section>
+
+  <div class="urgent-banner">
+    <p>🚨 Been arrested or charged with a crime? Don't wait—call now.</p>
+    <a href="tel:9036809466">(903) 680-WINN</a>
+  </div>
+
+  <section class="intro">
+    <div class="section-container">
+      <div class="intro-grid">
+        <div class="intro-content">
+          <h2>Fighting for <span>Your Rights</span></h2>
+          <p>
+            Being charged with a crime is one of the most stressful experiences you can face. 
+            Your freedom, your reputation, and your future are all on the line. You need an 
+            attorney who will fight for you—not just go through the motions.
+          </p>
+          <p>
+            Brandon T. Winn provides aggressive criminal defense representation in Upshur County 
+            and throughout East Texas. With courtroom experience and a commitment to his clients, 
+            he works tirelessly to achieve the best possible outcome in every case.
+          </p>
+          <p>
+            Whether you're facing a misdemeanor or a serious felony charge, you deserve an attorney 
+            who will listen to your side of the story, investigate the facts, and fight for your rights 
+            at every stage of the process.
+          </p>
+        </div>
+        <div class="intro-image">
+          <div class="intro-image-icon">⚖️</div>
+          <p>"Everyone deserves a vigorous defense. I'll be in your corner."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cases">
+    <div class="section-container">
+      <h2>Cases We <span>Handle</span></h2>
+      <div class="cases-grid">
+        <div class="case-card">
+          <div class="case-card-icon">🚗</div>
+          <h3>DWI / DUI</h3>
+          <p>First offense, repeat offenses, and felony DWI charges</p>
+        </div>
+        <div class="case-card">
+          <div class="case-card-icon">💊</div>
+          <h3>Drug Charges</h3>
+          <p>Possession, distribution, manufacturing, and trafficking</p>
+        </div>
+        <div class="case-card">
+          <div class="case-card-icon">👊</div>
+          <h3>Assault</h3>
+          <p>Simple assault, aggravated assault, and family violence</p>
+        </div>
+        <div class="case-card">
+          <div class="case-card-icon">🏠</div>
+          <h3>Theft & Burglary</h3>
+          <p>Shoplifting, burglary, robbery, and property crimes</p>
+        </div>
+        <div class="case-card">
+          <div class="case-card-icon">👨‍👩‍👧</div>
+          <h3>Domestic Violence</h3>
+          <p>Protective orders and family violence allegations</p>
+        </div>
+        <div class="case-card">
+          <div class="case-card-icon">🔫</div>
+          <h3>Weapons Charges</h3>
+          <p>Unlawful possession and weapons violations</p>
+        </div>
+        <div class="case-card">
+          <div class="case-card-icon">📋</div>
+          <h3>Probation Violations</h3>
+          <p>Revocation hearings and modifications</p>
+        </div>
+        <div class="case-card">
+          <div class="case-card-icon">🚔</div>
+          <h3>Traffic Offenses</h3>
+          <p>Serious traffic violations and license issues</p>
+        </div>
+        <div class="case-card">
+          <div class="case-card-icon">⚖️</div>
+          <h3>Felonies</h3>
+          <p>All felony charges requiring aggressive defense</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="approach">
+    <div class="section-container">
+      <h2>Our <span>Approach</span></h2>
+      <div class="approach-grid">
+        <div class="approach-item">
+          <h3>🔍 Thorough Investigation</h3>
+          <p>We investigate every aspect of your case, examining police reports, witness statements, and evidence to identify weaknesses in the prosecution's case.</p>
+        </div>
+        <div class="approach-item">
+          <h3>🛡️ Protect Your Rights</h3>
+          <p>We ensure your constitutional rights were respected—from the initial stop to the arrest to interrogation. Rights violations can lead to dismissed charges.</p>
+        </div>
+        <div class="approach-item">
+          <h3>💪 Aggressive Negotiation</h3>
+          <p>Many cases are resolved through negotiation. We fight for reduced charges, alternative sentencing, or dismissal when the facts support it.</p>
+        </div>
+        <div class="approach-item">
+          <h3>⚔️ Trial Ready</h3>
+          <p>If trial is the best option, we're ready. We prepare every case as if it's going to trial, because that preparation leads to better outcomes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="rights">
+    <div class="section-container">
+      <h2>Know Your <span>Rights</span></h2>
+      <p class="rights-subtitle">If you've been arrested or are under investigation, remember these important rights:</p>
+      <div class="rights-list">
+        <div class="rights-item">
+          <div class="rights-icon">🤐</div>
+          <div>
+            <h3>Right to Remain Silent</h3>
+            <p>You don't have to answer questions. Anything you say can be used against you. Politely decline to answer until your attorney is present.</p>
+          </div>
+        </div>
+        <div class="rights-item">
+          <div class="rights-icon">👨‍⚖️</div>
+          <div>
+            <h3>Right to an Attorney</h3>
+            <p>You have the right to have an attorney present during questioning. Ask for your lawyer immediately and don't say anything until they arrive.</p>
+          </div>
+        </div>
+        <div class="rights-item">
+          <div class="rights-icon">🚫</div>
+          <div>
+            <h3>Right to Refuse Searches</h3>
+            <p>You can refuse consent to search your vehicle, home, or belongings. If police search without consent or a warrant, the evidence may be inadmissible.</p>
+          </div>
+        </div>
+        <div class="rights-item">
+          <div class="rights-icon">📞</div>
+          <div>
+            <h3>Right to Make a Phone Call</h3>
+            <p>After arrest, you have the right to make a phone call. Use it to contact family or your attorney.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="section-container">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>What should I do if I'm arrested?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Stay calm and be polite, but exercise your rights. Clearly state that you wish to remain silent and that you want an attorney. Don't resist arrest, don't try to explain your side, and don't consent to searches. Call an attorney as soon as possible.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>How much does a criminal defense attorney cost?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Fees vary based on the complexity of the case and the charges involved. We offer competitive rates and payment plans for qualified clients. The cost of not having proper representation—potential jail time, fines, and a criminal record—far exceeds attorney fees. Contact us for a confidential consultation.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Can charges be dropped or reduced?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Yes, in many cases. Charges can be dismissed due to insufficient evidence, rights violations, or procedural errors. Charges can be reduced through plea negotiations. Every case is different, but an experienced attorney knows how to identify opportunities for the best outcome.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Will this go on my permanent record?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              A conviction typically results in a permanent criminal record. However, some offenses may be eligible for expunction (complete removal) or non-disclosure (sealing) under Texas law. We can advise you on your options and work toward outcomes that minimize long-term consequences.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Should I just plead guilty and get it over with?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Never plead guilty without consulting an attorney. A guilty plea results in a conviction on your record and can affect employment, housing, professional licenses, and more. Even if you think the evidence is strong, there may be defenses or negotiation opportunities you're not aware of.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="section-container">
+      <h2>Facing Criminal Charges?</h2>
+      <p>Time is critical. Call now for a confidential consultation about your case.</p>
+      <a href="tel:9036809466" class="btn">
+        📞 Call (903) 680-WINN
+      </a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <img src="images/favicon.png.png" alt="Winn Law" class="footer-mustache-img">
+        <span class="footer-text">© 2024 Winn Law Firm. All rights reserved.</span>
+      </div>
+    </div>
+    <p class="footer-disclaimer">
+      The information on this website is for general information purposes only. Nothing on this site should be taken as legal advice for any individual case or situation.
+    </p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.faq-question').forEach(question => {
+      question.addEventListener('click', () => {
+        const item = question.parentElement;
+        const isActive = item.classList.contains('active');
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+        if (!isActive) item.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
+
